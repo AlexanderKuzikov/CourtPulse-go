@@ -1,0 +1,11 @@
+# артефакты сборки и данные
+CourtPulse.exe
+courtpulse
+linux-dashboard-preview.png
+icon.png
+
+# данные генерируются приложением
+data/
+data-test/
+data-linux-test/
+*.tmp
